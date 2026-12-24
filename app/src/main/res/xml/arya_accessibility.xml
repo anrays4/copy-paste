@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- تنظیمات سرویس دسترسیپذیری:
+     - فقط رویدادهای «تغییر انتخاب متن»، «نمایش اعلان/توست» و «عوض شدن پنجره» را دریافت میکند
+       تا باتری کم مصرف شود (فقط همینها نشانهی کپی شدن هستند). -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewTextSelectionChanged|typeNotificationStateChanged|typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:notificationTimeout="100"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/access_desc"
+    android:settingsActivity="com.arya.clip.MainActivity" />
