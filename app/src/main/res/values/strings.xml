@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AryaClip</string>
+    <!-- توضیحی که در صفحه تنظیمات دسترسیپذیری گوشی نشان داده میشود -->
+    <string name="access_desc">هر بار متن arya کپی شود، به arya123 تبدیل میشود.</string>
 </resources>
